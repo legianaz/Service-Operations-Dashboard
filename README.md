@@ -1,4 +1,4 @@
-# Operations Intelligence Suite
+# Operations Intelligence Dashboard
 
 A four-page, role-based dashboard in a single self-contained HTML file. Open it
 in any browser; no install, no internet, no server. Chart library and data are
